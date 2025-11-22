@@ -1,0 +1,17 @@
+[
+  {
+    "question": "What is 5 + 7?",
+    "choices": ["10", "11", "12", "13"],
+    "answer": "12"
+  },
+  {
+    "question": "Which is a programming language?",
+    "choices": ["HTML", "Python", "CSS", "JPEG"],
+    "answer": "Python"
+  },
+  {
+    "question": "What is the binary of 5?",
+    "choices": ["101", "001", "110", "011"],
+    "answer": "101"
+  }
+]
